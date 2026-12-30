@@ -6,13 +6,7 @@ This repository keeps that screen and replaces the decision behind it. The invoi
 
 ## Live
 
-The UK South deployment has finished that promote.
-
-- [Production match](https://nldesk-nar6kqrn.azurewebsites.net/Match.aspx?invoice=INV-1001) shows the match service, £612.00, and 6 unmatched.
-- [Staging match](https://nldesk-nar6kqrn-staging.azurewebsites.net/Match.aspx?invoice=INV-1001) reports that the stored procedure is gone.
-- [Purchase order](https://nldesk-nar6kqrn.azurewebsites.net/PurchaseOrder.aspx) still shows John Doe.
-
-These addresses belong to resource group `rg-northlinedesk-uks` and stop when that group is deleted.
+The UK South deployment ran until the Azure free credits expired on 24 November 2026. The hosts no longer resolve. The screenshots below are the record.
 
 ## The problem
 
