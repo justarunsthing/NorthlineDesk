@@ -79,12 +79,6 @@ The clerk's screen is the same screen. The decision behind INV-1001 changed from
 
 The free subscription credits expire on 24 November 2026. These pages were still answering that afternoon, from resource group `rg-northlinedesk-uks` in UK South. The generated token in the resource names is `nar6kqrn`. The screenshots are the record for after the group is deleted. Names and the portal list are in `docs/azure-setup.md`. The £35.01 figure in `docs/cost.md` is the subscription credit balance. The October cost export stays as it was.
 
-| Surface | Host |
-| --- | --- |
-| Production desk | https://nldesk-nar6kqrn.azurewebsites.net |
-| Staging slot | https://nldesk-nar6kqrn-staging.azurewebsites.net |
-| Match API | https://nlapi-nar6kqrn.azurewebsites.net |
-
 The Reading depot page is the clerk's front door.
 
 ![Reading depot desk](docs/screenshots/desk-home.png)
